@@ -1,26 +1,26 @@
-# 开始使用 Linius 0.8.1
+# 开始使用 Linius 0.8.2
 
 ## 下载与校验
 
-从 [GitHub Release](https://github.com/Destined-at-Dawn/linius/releases/tag/v0.8.1) 或[官方下载页](https://download.yulitongxing.com/#livis)下载 `Linius-Setup-0.8.1-x64.exe`。
+从 [GitHub Release](https://github.com/Destined-at-Dawn/linius/releases/tag/v0.8.2) 或[官方下载页](https://download.yulitongxing.com/#livis)下载 `Linius-Setup-0.8.2-x64.exe`。
 
 在 PowerShell 中校验安装包
 
 ```powershell
-Get-FileHash .\Linius-Setup-0.8.1-x64.exe -Algorithm SHA256
+Get-FileHash .\Linius-Setup-0.8.2-x64.exe -Algorithm SHA256
 ```
 
 应得到
 
 ```text
-7c90f3afd40af58a17667d27d6ae8943a309e34b087b0b4610d04f621715b203
+6b057dfafe9a124e9596cc368c9477d32a4eb8959a75d6135e068e13c11b8135
 ```
 
 校验值不一致时不要运行文件，请重新下载。
 
 ## 安装与启动
 
-运行安装程序，按 Windows 向导选择安装目录。Linius 0.8.1 主程序默认直接进入工作台，不要求内测码。Windows SmartScreen 显示未知发布者时，先确认下载来源和 SHA-256，再按你的系统策略决定是否继续。
+运行安装程序，按 Windows 向导选择安装目录。Linius 0.8.2 主程序默认直接进入工作台，不要求内测码。Windows SmartScreen 显示未知发布者时，先确认下载来源和 SHA-256，再按你的系统策略决定是否继续。
 
 ## 导入资料
 
@@ -33,7 +33,7 @@ Get-FileHash .\Linius-Setup-0.8.1-x64.exe -Algorithm SHA256
 
 ## 读取本机 Agent 会话
 
-Agent Desk 随 0.8.1 安装包提供。它只在白名单目录内读取本机 Claude Code、Codex 和 Pi 的会话 JSONL，用于检索和查看会话详情。它不会替你发送消息，也不会把本机会话自动发布到公开仓库。
+Agent Desk 随 0.8.2 安装包提供。它只在白名单目录内读取本机 Claude Code、Codex 和 Pi 的会话 JSONL，用于检索和查看会话详情。它不会替你发送消息，也不会把本机会话自动发布到公开仓库。
 
 ## 插件
 
