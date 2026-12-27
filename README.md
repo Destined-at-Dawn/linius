@@ -6,7 +6,7 @@
 
 Windows x64 本地应用：导入你主动选择的资料，搜索聊天内容和附件，把需要的上下文接回 Linius 工作台。
 
-[**下载 Linius 0.7.8**](https://github.com/Destined-at-Dawn/livis/releases/tag/v0.7.8) · [**打开下载页**](https://download.yulitongxing.com/#livis) · [使用说明](docs/getting-started.md) · [问题反馈](https://github.com/Destined-at-Dawn/livis/issues)
+[**下载 Linius 0.8.1**](https://github.com/Destined-at-Dawn/linius/releases/tag/v0.8.1) · [**打开下载页**](https://download.yulitongxing.com/#livis) · [使用说明](docs/getting-started.md) · [问题反馈](https://github.com/Destined-at-Dawn/linius/issues)
 
 ![Linius Windows 实际运行画面](docs/assets/livis-windows.png)
 
@@ -16,32 +16,33 @@ Windows x64 本地应用：导入你主动选择的资料，搜索聊天内容�
 
 ## 当前版本
 
-Linius 0.7.8 是稳定版，提供 Windows x64 安装包和便携包，可以直接覆盖安装 0.7.8，聊天记录、设置和授权都会保留。Linius 是 Livis 的新名字，数据目录和更新通道沿用原来的位置。这一版大幅加快搜索，插件库支持在线更新，并新增 DeskBox 桥接免费插件。
+Linius 0.8.1 是稳定版，提供 Windows x64 安装包和便携包，可以直接覆盖安装 0.8.0，聊天记录、设置和本地知识库都会保留。Linius 是 Livis 的新名字，数据目录和更新通道沿用原来的位置。这一版重做了本地助手（学员、讲师、开发者三种模式），新增先查再做、整理文件夹和今天清单，第一次打开也更清爽。
 
 安装包 SHA-256
 
-`287131cc7cde01bc60d7726c44a8e25f91e3c75684131c702acc1220e2d7a1b7`
+`7c90f3afd40af58a17667d27d6ae8943a309e34b087b0b4610d04f621715b203`
 
 便携包 SHA-256
 
-`ff72bf53075abfe59d5b4de2c722b6c72392c100d220632c59235b063534c6a7`
+`31dceaf64b94034064db0e18a7baea7db1594f0c659354c2f922be0ae8123359`
 
-- [安装包与校验材料](downloads/0.7.8/)
-- [GitHub Release 下载](https://github.com/Destined-at-Dawn/livis/releases/tag/v0.7.8)
+- [安装包与校验材料](downloads/0.8.1/)
+- [GitHub Release 下载](https://github.com/Destined-at-Dawn/linius/releases/tag/v0.8.1)
 
 ## 下载后能做什么
 
 - **保留原件。** 导入 ZIP、TXT 和附件，原文件与解析结果分开保存。
 - **查找记录。** 对已导入的聊天文本和附件进行搜索，必要时打开原文件。
 - **读取本机 Agent 会话。** Agent Desk 在白名单目录内读取本机 Claude Code、Codex 和 Pi 会话 JSONL，展示可检索的会话详情。
-- **接回付费插件。** 聊天读取、同步和其他扩展能力按插件签名包与授权状态单独解锁。
+- **整理文件夹。** 先列出要怎么移动和改名，你勾好才动，动完能整次撤回。
+- **按需装插件。** Linius 全程免费，现有插件目前也都免费，在插件库里自己选装。
 - **保护本机数据。** 用户资料、账号凭据和设备环境不会打进公开仓库或下载页。
 
 ## 三步开始
 
-1. 从 [GitHub Release](https://github.com/Destined-at-Dawn/livis/releases/tag/v0.7.8) 或[官方下载页](https://download.yulitongxing.com/#livis)取得安装包。
-2. 用 `Get-FileHash .\Linius-Setup-0.7.8-x64.exe -Algorithm SHA256` 核对 SHA-256，再运行安装程序。
-3. 启动 Linius，选择本机资料位置，导入主动选择的资料；需要额外能力时再导入已签名付费插件。
+1. 从 [GitHub Release](https://github.com/Destined-at-Dawn/linius/releases/tag/v0.8.1) 或[官方下载页](https://download.yulitongxing.com/#livis)取得安装包。
+2. 用 `Get-FileHash .\Linius-Setup-0.8.1-x64.exe -Algorithm SHA256` 核对 SHA-256，再运行安装程序。
+3. 启动 Linius，选择本机资料位置，导入主动选择的资料；需要额外能力时再到插件库选装。
 
 ## 示例文件
 
